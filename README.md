@@ -5,7 +5,7 @@ This repository contains a Jupyter Notebook (`Sentiment_Analysis.ipynb`). The ob
 ## Repository Structure
 
 - `Sentiment_Analysis.ipynb`: Jupyter Notebook containing the main code.
-- `datasets/training.1600000.processed.noemoticon.csv`: Dataset.
+- `datasets/training.1600000.processed.noemoticon.csv`: Dataset.Unzip before using it
 - `Results/`: Folder where output are saved:
   - `Logistic_Regression_BoW_cm.png`: Confusion Matrix with Logistic Regression+BoW.
   - `Logistic_Regression_TF_IDF_cm.png`:  Confusion Matrix with Logistic Regression+TFIDF.
@@ -31,8 +31,8 @@ To run the Jupyter Notebook, you need at least the following Python packages:
 
  1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/kcnishan/NLP_sentiment_Assignment.git
-   cd NLP_sentiment_Assignment
+   git clone https://github.com/kcnishan/NLP_sentiment_Analysis_NB_LR.git
+   cd NLP_sentiment_Analysis_NB_LR
 ```
 
 
