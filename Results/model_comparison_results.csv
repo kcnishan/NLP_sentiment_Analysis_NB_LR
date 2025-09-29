@@ -1,0 +1,9 @@
+Model,Feature,Precision,Recall,F1-Score,CV F1 Mean,CV F1 Std,Confusion Matrix
+Naive Bayes,BoW,0.7726,0.7725,0.7724,0.772,0.0006,"[[125626  34374]
+ [ 38440 121560]]"
+Naive Bayes,TF-IDF,0.7691,0.7691,0.769,0.7687,0.001,"[[124314  35686]
+ [ 38217 121783]]"
+Logistic Regression,BoW,0.7902,0.7896,0.7895,0.7893,0.0009,"[[122749  37251]
+ [ 30069 129931]]"
+Logistic Regression,TF-IDF,0.7904,0.7903,0.7902,0.7899,0.0008,"[[124478  35522]
+ [ 31593 128407]]"
